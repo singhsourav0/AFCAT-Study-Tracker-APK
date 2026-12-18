@@ -1,0 +1,65 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="14dp"
+    android:background="@drawable/widget_background">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="AFCAT 01/2027"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="16sp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="9dp">
+        <TextView
+            android:id="@+id/widget_percent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0%"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold"/>
+        <TextView
+            android:id="@+id/widget_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:text="0 of 54 topics completed"
+            android:textColor="#DCE8F8"
+            android:textSize="11sp"/>
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/widget_progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:layout_marginTop="9dp"
+        android:max="54"
+        android:progress="0"
+        android:progressTint="#60A5FA"
+        android:progressBackgroundTint="#52647E"/>
+
+    <TextView android:id="@+id/widget_subject_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="10dp" android:text="English  0/10" android:textColor="#FFFFFF" android:textSize="12sp"/>
+    <TextView android:id="@+id/widget_subject_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="5dp" android:text="General Awareness  0/13" android:textColor="#FFFFFF" android:textSize="12sp"/>
+    <TextView android:id="@+id/widget_subject_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="5dp" android:text="Numerical Ability  0/18" android:textColor="#FFFFFF" android:textSize="12sp"/>
+    <TextView android:id="@+id/widget_subject_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="5dp" android:text="Reasoning  0/13" android:textColor="#FFFFFF" android:textSize="12sp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="10dp"
+        android:text="TAP TO UPDATE YOUR SYLLABUS"
+        android:textColor="#93C5FD"
+        android:textStyle="bold"
+        android:textSize="10sp"/>
+</LinearLayout>

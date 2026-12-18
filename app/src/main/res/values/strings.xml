@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AFCAT Study Tracker</string>
+    <string name="widget_description">AFCAT 01/2027 syllabus completion progress</string>
+</resources>
